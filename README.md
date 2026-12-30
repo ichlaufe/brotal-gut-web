@@ -1,4 +1,4 @@
-# brotal gut. – Webseite
+# Hoorye! – Webseite
 
 Hilfe, Datenschutzerklärung und Impressum der iPhone-App, veröffentlicht über GitHub Pages:
 https://ichlaufe.github.io/brotal-gut-web/
