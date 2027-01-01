@@ -1,7 +1,10 @@
-:root { --bg:#F4F0E6; --ink:#2A241D; --muted:#6E6457; --accent:#A8743A; }
-@media (prefers-color-scheme: dark) { :root { --bg:#1B1915; --ink:#F1ECE2; --muted:#A99F90; --accent:#CF9F62; } }
+:root { --bg:#F4F0E6; --ink:#2A241D; --muted:#6E6457; --accent:#A8743A; --rye:#7A5230; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1B1915; --ink:#F1ECE2; --muted:#A99F90; --accent:#CF9F62; --rye:#CF9F62; } }
 body { background:var(--bg); color:var(--ink); font:17px/1.55 -apple-system, system-ui, sans-serif; margin:0; }
 main { max-width:680px; margin:0 auto; padding:48px 20px 80px; }
 h1 { font-size:2rem; margin:0 0 .2em; } h2 { margin-top:2em; font-size:1.2rem; }
 a { color:var(--accent); } .muted { color:var(--muted); } nav a { margin-right:1em; }
 mark { background:#f5d27a; color:#2A241D; padding:0 .2em; }
+
+/* Wortmarke wie in der App: „rye“ (Roggen) in Roggen-Braun, nur im Logo. */
+.wordmark .rye { color:var(--rye); }
